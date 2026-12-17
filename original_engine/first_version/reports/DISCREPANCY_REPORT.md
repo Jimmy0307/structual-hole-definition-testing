@@ -1,0 +1,14 @@
+# Baseline discrepancy and correction record
+
+Baseline files are preserved. Revised results have separate paths and explicit scopes.
+
+1. **Legacy two-mode closure is wrong.** `scripts/sh_measures.py:native_two_mode_four_paths` returns to the starting left node; it enumerates four-cycles, not five-distinct-node four-paths. It can report closure=1 on K2,3, which has no simple six-cycle. Revised `metrics_v2.py:native_closure_reference` and independent fixtures distinguish simple four-path/six-cycle closure. Existing 5/5 tests did not detect this defect. The old two-mode oracle result must not support a methods claim.
+2. **Baseline oracle was not independent.** Baseline tests mostly called the same implementation. The revision uses separately installed NetworkX implementations, analytic fixtures, and exhaustive graph enumeration. Library parity is still distinct from original-paper reproduction.
+3. **Effective population matters.** The 2016 assignee graph has 43,414 observed nodes including 37,261 isolates, 6,153 nonisolates, 2,333 degree>=2 nodes, and 1,284 P>0 nodes. The old 1,144-row pilot was selected and duplicated some nodes across subgroup outputs; its distribution cannot be generalized to all nodes. The revision supplies all-node rows and validity flags.
+4. **Seven-term scope was too broad.** The usable baseline implementation is binary undirected O_j=1 only. Its nonunit-O path compares an O-weighted sum against an unweighted constraint. The revision explicitly restricts its seven terms to O_j=1 and keeps source fidelity separate from reconstruction parity. O denotes alter organization/concentration in the source, not graph openness.
+5. **Historical citation lag was not actually estimated.** The baseline counts same-year targets as date-known but does not calculate day differences; prior-year known master targets were classified unknown. The revision joins against all years in the grant master and retains unknown historical targets explicitly.
+6. **SHA256 is content identity, not official provenance.** Source URLs in the baseline were constructed declarations. Official release identity remains unverified until an acquisition receipt or publisher metadata/checksum binds the local archives to a release. All hashes are retained.
+7. **AI strict tier uses current CPC.** This may include later reclassifications. It remains a descriptive frozen subgroup; historical prediction must use at-issue or explicitly leakage-qualified features.
+8. **Primary inventory key ambiguity.** Baseline `primary_utility_2016_2025` contains 3,261,532 raw utility rows; the actual nonwithdrawn primary is the separate `_excluding_withdrawn` key (3,247,494). Revised grant index records `primary` directly and validates unique IDs.
+
+Full independent findings and exact diagnostics are retained under `review/` when completed.

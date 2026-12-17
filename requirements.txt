@@ -1,0 +1,7 @@
+numpy==2.4.6
+pandas==3.0.3
+pyarrow==23.0.0
+scipy==1.17.1
+networkx==3.6.1
+xlsxwriter==3.2.9
+pytest==9.0.2

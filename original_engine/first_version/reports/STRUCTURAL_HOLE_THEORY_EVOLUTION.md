@@ -1,0 +1,11 @@
+# 理論與測量路徑：來源查核後的工作綱要
+
+原始構念、方法與結果要分層：非冗餘聯繫和競爭優勢的理論命題，不能與某個network score或Top-k label視為同一事物。Burt本機34頁文件是文集濃縮章節，頁57起；原專書Formalizing the Argument未由此檔取得。來源身分圖像證據見burt92_identity/。
+
+Freeman路徑centrality與Gould–Fernandez角色型有向仲介提供互補的數學視角；Burt effective size、efficiency、constraint及hierarchy則組合聯繫規模、冗餘與集中。Borgatti1997簡化了二元effective size，並不使所有brokerage構念相同。
+
+後續延伸包含RSH的reinforcement、ISH的degree-weighting、native二模、information diffusion／spanner identification、community spectral objective與economic utility。這些方法可能依賴不同觀測資料與目標函數；同名structural hole不代表量尺可直接互換。
+
+Everett–Borgatti2020與Johnson–Sasson2026對constraint的組成與解釋提出診斷；Borgatti–Everett2026將機會量與排他性分開。Overlapping membership處理多類別成員身分。研究應檢驗這些主張的條件，而非因出版年份或新穎名稱優待某個方法。
+
+25篇文獻逐篇的定義、DOI、原式、頁碼、驗證與讀取範圍詳literature/三份A4登錄表。此綱要不是完整文獻史，未由新專利結果推論整個理論成立或失效。

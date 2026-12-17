@@ -1,0 +1,91 @@
+{
+  "canonical_baseline": {
+    "accepted_production": 2632,
+    "benchmark_status": "BENCHMARK_PARTIAL_WITH_BLOCKERS",
+    "effective_blocked": 7781,
+    "frozen_audit_manifest_sha256": "a7f9ecc64ced0a731e5397d3642461ca42af4e85c6692a7ca00582c3e6de3624",
+    "frozen_effective_status_account_sha256": "14b7d498f8fcedea643e3b910ea4c420f4841291236c6bb74cbc379c1cace088",
+    "historical_reuse": 275,
+    "queue": "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\evidence\\UPDATED_RUN_QUEUE_OFFLINE_20261213T071244538800Z_13809.csv",
+    "queue_sha256": "fc59fa72082433f51a431561b6154e98c13a9ad9b3704a2f32bce61529898e74",
+    "raw_blocked": 8927,
+    "raw_not_applicable": 1975,
+    "root": "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208"
+  },
+  "code_sha256": {
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\launch_v4.ps1": "93dd8bc401fb7d76c1909213f771cb86ab1b4677c45e49e6fde890fa8a255d5f",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\scripts\\v4_core.py": "0ae4902fa1b376e99e0a6d6a9e8751d24eccdb2f352052f29cda2e48e42b3764",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\scripts\\v4_pipeline.py": "75af0e62ab6775c30906417dfbf962c86626047f9397bbcf80258322dfb822c2",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\scripts\\v4_r2_recovery.py": "c2abd5594379f08a6584dd6481ac3e95dace5b0efe185283c264d88135a2a03e",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\scripts\\v4_runner.py": "a8b1e630098aa03cdbb3d9952c6bf96deb7c516ede9573b8fd11668760cd4f32",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\scripts\\v4_test_harness.py": "106e1d9ec831e17cb18a2784ddbd3840ff91611de7fe2b27ed5dbf2f2ca43eff",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\tests\\__init__.py": "95700a3af2427f810fb9565555401477a232f2f281cd059216dac6a87b015145",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\tests\\test_v4_core.py": "7aadcdcaa7a5ccf3e5a6e77f3132b8b0eb4de094fb9265d4b7a45620a3c4a7f0",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\tests\\test_v4_pipeline_state.py": "647335edf62843112e1580cf1135221e730f4b4fcdcd22bdaf0070701d7d8683",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\tests\\test_v4_r2_recovery.py": "e26067e1ec5af71ead4d56aabaf974716c46f7b15b70b99019906940fc674316"
+  },
+  "comparison_contract": {
+    "casebook": {
+      "full_exact_max_nodes": 5000,
+      "large_unit_sample": "five degree quintiles; 250 nodes per quintile; stable SHA-256 ordering, seed V4_CASEBOOK_20261214_1",
+      "max_rows_per_pair": 20
+    },
+    "clustering_and_community": "NEEDS_RESEARCH_REVIEW unless an existing validated graph statistic and exact community contract are present; never impute unavailable values",
+    "cross_weight_scope": "projection layers only; binary/count/fractional positive co-occurrence variants; same cohort/window; common node IDs; label separately",
+    "empirical_near_agreement_thresholds": {
+      "kendall_tau_b_min": 0.9,
+      "minimum_common_nodes": 30,
+      "spearman_rho_min": 0.95,
+      "top_decile_jaccard_min": 0.8
+    },
+    "inference": "descriptive; no causal claims or multiple-comparison significance tests",
+    "kendall": "SciPy compiled O(n log n) tau-b; exact integer discordance reconstructed from tie counts; validated against Fenwick oracle",
+    "mathematical_equivalence": "only source-documented definitional relation; high rank agreement is empirical near-agreement only",
+    "primary_scope": "same cohort, canonical layer, window, and exact network fingerprint",
+    "score_direction": "only frozen R12 mapping or explicit registry output contract; unresolved direction is excluded and reported",
+    "selection_bias": "cell-level accepted-vs-effective-blocked composition; reuse, N/A, extension, and equivalence are separate; no inverse-probability correction without a validated inclusion model",
+    "ties": "average ranks; raw values retained; inclusive top-decile cut includes all exact cutoff ties",
+    "undefined": "null/non-finite values excluded pairwise; count and report missingness; never recode undefined as zero",
+    "unit": "node-level native output only; dyadic/edge outputs excluded from node ranking",
+    "window_roles": {
+      "annual_2016_2025": "primary",
+      "rolling3_rolling5_pooled": "sensitivity; overlapping windows are dependent"
+    }
+  },
+  "outputs_excluded_from_original_accepted_cells": true,
+  "read_only_sources": true,
+  "resource_contract": {
+    "concurrency": 1,
+    "maximum_wall_seconds_per_unit": 1800,
+    "minimum_available_ram_bytes_before_new_unit": 8589934592,
+    "retry_policy": "one bounded crash recovery and one bounded resource resume; hard failures stay blocked; verified completed units are immutable",
+    "target_peak_rss_bytes_per_unit": 4294967296
+  },
+  "schema": "shb-v4-analysis-contract/2",
+  "source_sha256": {
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\01_FINAL_MEASUREMENT_CONTRACT.md": "88efd290c0a77b1de5311d3c3dd5da1499e2ac108a7d50abd6ef1ba91dae82b3",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\closure_20261207_data_preflight\\ALGORITHM_REGISTRY_88_DATA_PREFLIGHT_20261207.csv": "0581ec541f97a0fe84f52fcbd018fa68b4bedbcd102b44164856bea524c5eb83",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\official_data_intake_20261207\\REUSE_RECEIPT_REAUDIT_275_20261207.csv": "d297736a72935bed2e7fa7e7a80b281737875e7b948d2ce128f4afbb25900ed9",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\evidence\\UPDATED_RUN_QUEUE_OFFLINE_20261213T071244538800Z_13809.csv": "fc59fa72082433f51a431561b6154e98c13a9ad9b3704a2f32bce61529898e74",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\evidence\\UPDATED_RUN_QUEUE_OFFLINE_20261213T071244538800Z_13809_RECEIPT.json": "1c6a3b64ac5512d2dff555785bbc20401713af0cdef70945d4b98c10ecd1abe0",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\methods\\_p4_descbetw_common.py": "76867bdb7948dc1dd738649cdeec31b38dec500582f1efb5fa1a7748099fd086",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\methods\\density.py": "efacf939b2e76c7553afd4963693a472e08bc5c0852d54d592a168001a4d5b57",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\networks\\NETWORK_MANIFEST_cpc.csv": "362371ea8eed170b34b10f13be483dea46540e7e99e89eade1197e3216cda995",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\networks\\NETWORK_MANIFEST_inv_cit_asg.csv": "371d28a03220c141d2243e06dc2d8f1cad2ff19a3bb0be7329e6e899ff23370b",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\networks\\NETWORK_MANIFEST_v34_citation_r1.csv": "be49106e436f247cd99f22f58f939218197cf5eee10dc01aa0571e5bfe38eae6",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\networks\\NETWORK_MANIFEST_v34_cpc_fractional_variant.csv": "c5d1453426e51525d24025db907475950aaaf68ef4dbbc2b6c2d3d1a50184ce1",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\p4_r11\\coverage_compare\\v2\\COMPARISON_CELL_INVENTORY_V2.csv": "59f8e8bf8b9493f0240834fbf1363755781de1887507586acc05a70db480aa42",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\p4_r11\\coverage_compare\\v2\\COMPARISON_PAIRWISE_LONG_V2.csv": "48466fc3d067ecc4b5f866e6fcd49a57dc7624978b117de52d2df504c2f7dac5",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\p4_r11\\coverage_compare\\v2\\FROZEN_COMPARISON_V2_MANIFEST.json": "7f901b225d0b6494ab8629a19b1f55af5441274b8df89fa3fa3fe7e41acb2b57",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\p4_r11\\coverage_compare\\v2\\METHOD_OUTPUT_COLUMN_MAPPING_V2.csv": "264b13b0f41bdbf8fa8ec101f801d680c2a1defad2536df68def46b9097e2d64",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\p4_report\\postrun_v3_4\\ACCEPTED_INCREMENT_LEDGER_P0_TO_V3_4_1.csv": "628851fb27c9bf25bbc901d1330399684af17b6bcd87d83c202c2d8ba3b36ecc",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\p4_report\\postrun_v3_4\\P4_POSTRUN_VERDICT_V3_4_1.json": "297b6a816ff74768882fcf069f0b7525ca362196ad1580ea49357e2d513e5298",
+    "C:\\NTUST_PAPER\\outputs\\00_CURRENT\\STRUCTURAL_HOLE_MEASUREMENT_BENCHMARK_20261202\\revision_20261203\\implementation_inventory_20261204\\offline_engineering_20261207\\offline_supervisor_20261208\\v4_disagreement\\runs\\v4_20261214_r2\\V4_DEVELOPMENT_BASELINE.json": "b67a7432eaa0bb3d90dc006fd3e77b32e9d80d6106156ac69e698055a90d960d",
+    "C:\\Users\\user\\Documents\\ChatGPT\\千篇論文研究\\codex_runs\\SHB_20261214\\SHB_EFFECTIVE_STATUS_ACCOUNT_20261214.csv": "14b7d498f8fcedea643e3b910ea4c420f4841291236c6bb74cbc379c1cace088",
+    "C:\\Users\\user\\Documents\\ChatGPT\\千篇論文研究\\codex_runs\\SHB_20261214\\SHB_M1_METHOD_STATUS_20261214.csv": "4931df45805e09c03e5c9f3b09d4ef23b1cbabfc02a3c79b60616684592fe8f3",
+    "C:\\Users\\user\\Documents\\ChatGPT\\千篇論文研究\\codex_runs\\SHB_20261214\\SHB_STATUS_AUDIT_MANIFEST_20261214.json": "a7f9ecc64ced0a731e5397d3642461ca42af4e85c6692a7ca00582c3e6de3624",
+    "C:\\Users\\user\\Documents\\ChatGPT\\千篇論文研究\\codex_runs\\SHB_20261214\\SHB_STATUS_AUDIT_SUMMARY_20261214.json": "ad32df4ec6c9793bcdc6c2fba65c28a8ee0cdac604ea24dae68a771fdaf1bdef",
+    "C:\\Users\\user\\Documents\\ChatGPT\\千篇論文研究\\reports\\METHOD_AUDIT_LEDGER_20261213.csv": "f63f35758f0ad39071b4e65a744da2ec7159b4680b3e66a8094b27d4e7327c26",
+    "C:\\Users\\user\\Documents\\ChatGPT\\千篇論文研究\\reports\\SHB_READ_ONLY_AUDIT_20261213_ZH.md": "136348d1ff6377859ba692fe75bd1798f1cd4fb361e13a925d4d65e7a1c0ba9a"
+  }
+}

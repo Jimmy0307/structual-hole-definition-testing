@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/raw/
+results/scores/
+results/hole_lists/*.csv
