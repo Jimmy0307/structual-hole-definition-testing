@@ -8,6 +8,7 @@ import json
 import logging
 import re
 from collections.abc import Callable
+from datetime import datetime
 from pathlib import Path
 
 import numpy as np
@@ -101,6 +102,7 @@ def list_holes(net: Network, later: dict[tuple[str, str], int] | None) -> tuple[
 
 def write_excel(path: Path, sheets: dict[str, pd.DataFrame]) -> None:
     with pd.ExcelWriter(path, engine="xlsxwriter") as book:
+        book.book.set_properties({"created": datetime(2026, 12, 17)})  # fixed, so identical content gives an identical file
         for title, d in sheets.items():
             d.to_excel(book, sheet_name=title, index=False)
             sheet = book.sheets[title]
