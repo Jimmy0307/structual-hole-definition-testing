@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.parquet binary
+*.xlsx binary
+*.pptx binary
+*.png binary
+original_engine/** -text

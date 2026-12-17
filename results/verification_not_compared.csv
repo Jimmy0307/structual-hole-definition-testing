@@ -1,0 +1,156 @@
+network,window,measure
+technology,pooled_2016_2025,js_term5 (no accepted result)
+technology,pooled_2016_2025,js_term6 (no accepted result)
+technology,pooled_2016_2025,js_term7 (no accepted result)
+technology,pooled_2016_2025,ego_betweenness (no accepted result)
+technology,rolling5_2016_2020,js_term5 (no accepted result)
+technology,rolling5_2016_2020,js_term6 (no accepted result)
+technology,rolling5_2016_2020,js_term7 (no accepted result)
+technology,rolling5_2017_2021,js_term5 (no accepted result)
+technology,rolling5_2017_2021,js_term6 (no accepted result)
+technology,rolling5_2017_2021,js_term7 (no accepted result)
+technology,rolling5_2018_2022,js_term5 (no accepted result)
+technology,rolling5_2018_2022,js_term6 (no accepted result)
+technology,rolling5_2018_2022,js_term7 (no accepted result)
+technology,rolling5_2019_2023,js_term5 (no accepted result)
+technology,rolling5_2019_2023,js_term6 (no accepted result)
+technology,rolling5_2019_2023,js_term7 (no accepted result)
+technology,rolling5_2020_2024,js_term5 (no accepted result)
+technology,rolling5_2020_2024,js_term6 (no accepted result)
+technology,rolling5_2020_2024,js_term7 (no accepted result)
+technology,rolling5_2021_2025,js_term5 (no accepted result)
+technology,rolling5_2021_2025,js_term6 (no accepted result)
+technology,rolling5_2021_2025,js_term7 (no accepted result)
+technology,year_2016,degree (no accepted result)
+technology,year_2016,strength_count (no accepted result)
+technology,year_2016,P (no accepted result)
+technology,year_2016,PQ (no accepted result)
+technology,year_2016,Q (no accepted result)
+technology,year_2016,constraint_count (no accepted result)
+technology,year_2016,constraint_fractional (no accepted result)
+technology,year_2016,tie_concentration_count (no accepted result)
+technology,year_2016,efficiency (no accepted result)
+technology,year_2016,density (no accepted result)
+technology,year_2016,js_term5 (no accepted result)
+technology,year_2016,js_term6 (no accepted result)
+technology,year_2016,js_term7 (no accepted result)
+assignee,pooled_2016_2025,Q_bypass
+assignee,pooled_2016_2025,Q_walk
+assignee,pooled_2016_2025,SHCE_eta0_gamma0
+assignee,pooled_2016_2025,SHCE_eta0_gamma0.5
+assignee,pooled_2016_2025,SHCE_eta0_gamma1
+assignee,pooled_2016_2025,SHCE_eta0.5_gamma0
+assignee,pooled_2016_2025,SHCE_eta0.5_gamma0.5
+assignee,pooled_2016_2025,SHCE_eta0.5_gamma1
+assignee,rolling3_2016_2018,Q_bypass
+assignee,rolling3_2016_2018,Q_walk
+assignee,rolling3_2016_2018,SHCE_eta0_gamma0
+assignee,rolling3_2016_2018,SHCE_eta0_gamma0.5
+assignee,rolling3_2016_2018,SHCE_eta0_gamma1
+assignee,rolling3_2016_2018,SHCE_eta0.5_gamma0
+assignee,rolling3_2016_2018,SHCE_eta0.5_gamma0.5
+assignee,rolling3_2016_2018,SHCE_eta0.5_gamma1
+assignee,rolling3_2017_2019,Q_bypass
+assignee,rolling3_2017_2019,Q_walk
+assignee,rolling3_2017_2019,SHCE_eta0_gamma0
+assignee,rolling3_2017_2019,SHCE_eta0_gamma0.5
+assignee,rolling3_2017_2019,SHCE_eta0_gamma1
+assignee,rolling3_2017_2019,SHCE_eta0.5_gamma0
+assignee,rolling3_2017_2019,SHCE_eta0.5_gamma0.5
+assignee,rolling3_2017_2019,SHCE_eta0.5_gamma1
+assignee,rolling3_2018_2020,Q_bypass
+assignee,rolling3_2018_2020,Q_walk
+assignee,rolling3_2018_2020,SHCE_eta0_gamma0
+assignee,rolling3_2018_2020,SHCE_eta0_gamma0.5
+assignee,rolling3_2018_2020,SHCE_eta0_gamma1
+assignee,rolling3_2018_2020,SHCE_eta0.5_gamma0
+assignee,rolling3_2018_2020,SHCE_eta0.5_gamma0.5
+assignee,rolling3_2018_2020,SHCE_eta0.5_gamma1
+assignee,rolling3_2019_2021,Q_bypass
+assignee,rolling3_2019_2021,Q_walk
+assignee,rolling3_2019_2021,SHCE_eta0_gamma0
+assignee,rolling3_2019_2021,SHCE_eta0_gamma0.5
+assignee,rolling3_2019_2021,SHCE_eta0_gamma1
+assignee,rolling3_2019_2021,SHCE_eta0.5_gamma0
+assignee,rolling3_2019_2021,SHCE_eta0.5_gamma0.5
+assignee,rolling3_2019_2021,SHCE_eta0.5_gamma1
+assignee,rolling3_2020_2022,Q_bypass
+assignee,rolling3_2020_2022,Q_walk
+assignee,rolling3_2020_2022,SHCE_eta0_gamma0
+assignee,rolling3_2020_2022,SHCE_eta0_gamma0.5
+assignee,rolling3_2020_2022,SHCE_eta0_gamma1
+assignee,rolling3_2020_2022,SHCE_eta0.5_gamma0
+assignee,rolling3_2020_2022,SHCE_eta0.5_gamma0.5
+assignee,rolling3_2020_2022,SHCE_eta0.5_gamma1
+assignee,rolling3_2021_2023,Q_bypass
+assignee,rolling3_2021_2023,Q_walk
+assignee,rolling3_2021_2023,SHCE_eta0_gamma0
+assignee,rolling3_2021_2023,SHCE_eta0_gamma0.5
+assignee,rolling3_2021_2023,SHCE_eta0_gamma1
+assignee,rolling3_2021_2023,SHCE_eta0.5_gamma0
+assignee,rolling3_2021_2023,SHCE_eta0.5_gamma0.5
+assignee,rolling3_2021_2023,SHCE_eta0.5_gamma1
+assignee,rolling3_2022_2024,Q_bypass
+assignee,rolling3_2022_2024,Q_walk
+assignee,rolling3_2022_2024,SHCE_eta0_gamma0
+assignee,rolling3_2022_2024,SHCE_eta0_gamma0.5
+assignee,rolling3_2022_2024,SHCE_eta0_gamma1
+assignee,rolling3_2022_2024,SHCE_eta0.5_gamma0
+assignee,rolling3_2022_2024,SHCE_eta0.5_gamma0.5
+assignee,rolling3_2022_2024,SHCE_eta0.5_gamma1
+assignee,rolling3_2023_2025,Q_bypass
+assignee,rolling3_2023_2025,Q_walk
+assignee,rolling3_2023_2025,SHCE_eta0_gamma0
+assignee,rolling3_2023_2025,SHCE_eta0_gamma0.5
+assignee,rolling3_2023_2025,SHCE_eta0_gamma1
+assignee,rolling3_2023_2025,SHCE_eta0.5_gamma0
+assignee,rolling3_2023_2025,SHCE_eta0.5_gamma0.5
+assignee,rolling3_2023_2025,SHCE_eta0.5_gamma1
+assignee,rolling5_2016_2020,Q_bypass
+assignee,rolling5_2016_2020,Q_walk
+assignee,rolling5_2016_2020,SHCE_eta0_gamma0
+assignee,rolling5_2016_2020,SHCE_eta0_gamma0.5
+assignee,rolling5_2016_2020,SHCE_eta0_gamma1
+assignee,rolling5_2016_2020,SHCE_eta0.5_gamma0
+assignee,rolling5_2016_2020,SHCE_eta0.5_gamma0.5
+assignee,rolling5_2016_2020,SHCE_eta0.5_gamma1
+assignee,rolling5_2017_2021,Q_bypass
+assignee,rolling5_2017_2021,Q_walk
+assignee,rolling5_2017_2021,SHCE_eta0_gamma0
+assignee,rolling5_2017_2021,SHCE_eta0_gamma0.5
+assignee,rolling5_2017_2021,SHCE_eta0_gamma1
+assignee,rolling5_2017_2021,SHCE_eta0.5_gamma0
+assignee,rolling5_2017_2021,SHCE_eta0.5_gamma0.5
+assignee,rolling5_2017_2021,SHCE_eta0.5_gamma1
+assignee,rolling5_2018_2022,Q_bypass
+assignee,rolling5_2018_2022,Q_walk
+assignee,rolling5_2018_2022,SHCE_eta0_gamma0
+assignee,rolling5_2018_2022,SHCE_eta0_gamma0.5
+assignee,rolling5_2018_2022,SHCE_eta0_gamma1
+assignee,rolling5_2018_2022,SHCE_eta0.5_gamma0
+assignee,rolling5_2018_2022,SHCE_eta0.5_gamma0.5
+assignee,rolling5_2018_2022,SHCE_eta0.5_gamma1
+assignee,rolling5_2019_2023,Q_bypass
+assignee,rolling5_2019_2023,Q_walk
+assignee,rolling5_2019_2023,SHCE_eta0_gamma0
+assignee,rolling5_2019_2023,SHCE_eta0_gamma0.5
+assignee,rolling5_2019_2023,SHCE_eta0_gamma1
+assignee,rolling5_2019_2023,SHCE_eta0.5_gamma0
+assignee,rolling5_2019_2023,SHCE_eta0.5_gamma0.5
+assignee,rolling5_2019_2023,SHCE_eta0.5_gamma1
+assignee,rolling5_2020_2024,Q_bypass
+assignee,rolling5_2020_2024,Q_walk
+assignee,rolling5_2020_2024,SHCE_eta0_gamma0
+assignee,rolling5_2020_2024,SHCE_eta0_gamma0.5
+assignee,rolling5_2020_2024,SHCE_eta0_gamma1
+assignee,rolling5_2020_2024,SHCE_eta0.5_gamma0
+assignee,rolling5_2020_2024,SHCE_eta0.5_gamma0.5
+assignee,rolling5_2020_2024,SHCE_eta0.5_gamma1
+assignee,rolling5_2021_2025,Q_bypass
+assignee,rolling5_2021_2025,Q_walk
+assignee,rolling5_2021_2025,SHCE_eta0_gamma0
+assignee,rolling5_2021_2025,SHCE_eta0_gamma0.5
+assignee,rolling5_2021_2025,SHCE_eta0_gamma1
+assignee,rolling5_2021_2025,SHCE_eta0.5_gamma0
+assignee,rolling5_2021_2025,SHCE_eta0.5_gamma0.5
+assignee,rolling5_2021_2025,SHCE_eta0.5_gamma1

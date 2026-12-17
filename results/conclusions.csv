@@ -1,0 +1,98 @@
+﻿結論,簡報上的數字,這次重算,一致,備註,代號
+2016–2025 年美國發明專利件數,3247494.0,3247494.0,True,,patents
+2017 年技術之間的洞,169066.0,169066.0,True,,tech_holes_2017
+其中只有一個中間人的,6858.0,6858.0,True,,tech_single_2017
+十年合併後技術之間的洞,141196.0,141196.0,True,,tech_holes_pooled
+2017 年公司之間的洞,76439.0,76439.0,True,,firm_holes_2017
+其中只有一個中間人的,69860.0,69860.0,True,,firm_single_2017
+十年合併後公司之間的洞,1713380.0,1713380.0,True,,firm_holes_pooled
+其中只有一個中間人的,1466550.0,1466550.0,True,,firm_single_pooled
+十年合併的專利權人數,215981.0,215981.0,True,,firms_pooled
+其中有合作對象的,34762.0,34762.0,True,,firms_with_partner_pooled
+十年合併：Q 滿分並列的機構數,3109.0,3109.0,True,,firm_perfect_Q_pooled
+法國 CNRS 身邊的洞（十年合併）,363804.0,363804.0,True,,firm_holes_cnrs
+加州大學身邊的洞（十年合併）,145014.0,145014.0,True,,firm_holes_california
+2016 年 Constraint 與 Q 前 10 名相同個數,1.0,1.0,True,,top10_same_Q_2016
+2017 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2017
+2018 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2018
+2019 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2019
+2020 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2020
+2021 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2021
+2022 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2022
+2023 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2023
+2024 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2024
+2025 年 Constraint 與 Q 前 10 名相同個數,0.0,0.0,True,,top10_same_Q_2025
+2016 年 Constraint 與 Q 的名次相像度,0.109,0.10941,True,,rho_constraint_Q_2016
+2017 年 Constraint 與 Q 的名次相像度,0.115,0.11486,True,,rho_constraint_Q_2017
+2018 年 Constraint 與 Q 的名次相像度,0.096,0.09644,True,,rho_constraint_Q_2018
+2019 年 Constraint 與 Q 的名次相像度,0.091,0.09051,True,,rho_constraint_Q_2019
+2020 年 Constraint 與 Q 的名次相像度,0.109,0.10906,True,,rho_constraint_Q_2020
+2021 年 Constraint 與 Q 的名次相像度,0.078,0.07837,True,,rho_constraint_Q_2021
+2022 年 Constraint 與 Q 的名次相像度,0.073,0.07327,True,,rho_constraint_Q_2022
+2023 年 Constraint 與 Q 的名次相像度,0.043,0.04302,True,,rho_constraint_Q_2023
+2024 年 Constraint 與 Q 的名次相像度,0.092,0.09209,True,,rho_constraint_Q_2024
+2025 年 Constraint 與 Q 的名次相像度,0.06,0.06031,True,,rho_constraint_Q_2025
+2016 年 Constraint 與 P 前 10 名相同個數,9.0,10.0,True,簡報有誤，以重算為準,top10_same_P_2016
+2017 年 Constraint 與 P 前 10 名相同個數,10.0,10.0,True,,top10_same_P_2017
+2018 年 Constraint 與 P 前 10 名相同個數,10.0,10.0,True,,top10_same_P_2018
+2019 年 Constraint 與 P 前 10 名相同個數,9.0,9.0,True,,top10_same_P_2019
+2020 年 Constraint 與 P 前 10 名相同個數,10.0,10.0,True,,top10_same_P_2020
+2021 年 Constraint 與 P 前 10 名相同個數,9.0,10.0,True,簡報有誤，以重算為準,top10_same_P_2021
+2022 年 Constraint 與 P 前 10 名相同個數,10.0,10.0,True,,top10_same_P_2022
+2023 年 Constraint 與 P 前 10 名相同個數,9.0,10.0,True,簡報有誤，以重算為準,top10_same_P_2023
+2024 年 Constraint 與 P 前 10 名相同個數,10.0,10.0,True,,top10_same_P_2024
+2025 年 Constraint 與 P 前 10 名相同個數,9.0,9.0,True,,top10_same_P_2025
+2016 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.995,0.99538,True,,rho_constraint_P_2016
+2017 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.995,0.99494,True,,rho_constraint_P_2017
+2018 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.995,0.99463,True,,rho_constraint_P_2018
+2019 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.995,0.9947,True,,rho_constraint_P_2019
+2020 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.995,0.99452,True,,rho_constraint_P_2020
+2021 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.995,0.99477,True,,rho_constraint_P_2021
+2022 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.994,0.99413,True,,rho_constraint_P_2022
+2023 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.994,0.99413,True,,rho_constraint_P_2023
+2024 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.994,0.99442,True,,rho_constraint_P_2024
+2025 年 Constraint 與 P 的名次相像度（有 Q 分數的技術）,0.995,0.99456,True,,rho_constraint_P_2025
+十年合併：Constraint 與 Q 前 10 名相同個數,1.0,1.0,True,,top10_same_Q_pooled
+2017 年 Constraint 與 Q 的名次相像度,0.11,0.1149,True,,rho_2017_Q
+2017 年 Constraint 與 Efficiency 的名次相像度,0.81,0.8082,True,,rho_2017_efficiency
+2017 年 Constraint 與 RSH（平均） 的名次相像度,0.83,0.8305,True,,rho_2017_RSH_average
+2017 年 Constraint 與 HIS 的名次相像度,0.86,0.8597,True,,rho_2017_HIS
+2017 年 Constraint 與 PQ 的名次相像度,0.97,0.9739,True,,rho_2017_PQ
+2017 年 Constraint 與 Effective Size 的名次相像度,0.99,0.9907,True,,rho_2017_effective_size
+2017 年 Constraint 與 RSH（總分） 的名次相像度,0.99,0.9939,True,,rho_2017_RSH
+2017 年 Constraint 與 P 的名次相像度,1.0,0.9952,True,,rho_2017_P
+2017 年 Constraint 與 ISH 的名次相像度,1.0,0.9993,True,,rho_2017_ISH
+2017 年 Constraint 與 連線數 的名次相像度,0.997,0.99706,True,,rho_2017_degree
+2017 年 Q 與連線數的名次相像度,0.12,0.1233,True,,rho_2017_degree_Q
+2017 年 B27J 在 Constraint 的名次,641.0,641.0,True,,rank_B27J_constraint
+2017 年 B27J 在 RSH（總分） 的名次,627.0,627.0,True,,rank_B27J_RSH
+2017 年 B27J 在 RSH（平均） 的名次,117.0,117.0,True,,rank_B27J_RSH_average
+2017 年 B27J 在 Q 的名次,2.0,2.0,True,,rank_B27J_Q
+2017 年 G02C 在 Constraint 的名次,267.0,267.0,True,,rank_G02C_constraint
+2017 年 G02C 在 RSH（總分） 的名次,297.0,297.0,True,,rank_G02C_RSH
+2017 年 G02C 在 RSH（平均） 的名次,473.0,473.0,True,,rank_G02C_RSH_average
+2017 年 G02C 在 Q 的名次,602.0,602.0,True,,rank_G02C_Q
+九年內進過 Constraint 前 10 名的技術數,13.0,13.0,True,,constraint_names_in_9_years
+九年都在 Constraint 前 10 名的技術數,7.0,7.0,True,,constraint_every_year
+九年內進過 Q 前 10 名的技術數,45.0,45.0,True,,Q_names_in_9_years
+九年都在 Q 前 10 名的技術數,0.0,0.0,True,,Q_every_year
+2017 年 Constraint 前 10 名碰得到的洞（占全部）,0.947,0.94706,True,,coverage_constraint_2017
+2017 年 Q 前 10 名碰得到的洞（占全部）,0.008,0.00767,True,,coverage_Q_2017
+2017 年跨在兩個圈子之間的洞,0.84,0.8379,True,,holes_between_communities_2017
+技術大類：Constraint 記有無與記次數的相像度（九年中位數）,0.41,0.4079,True,,median_rho_binary_count
+同上，前 10% 名單相同率,0.15,0.1453,True,,median_top_decile_binary_count
+只有 1 個中間人的洞，後來連上的比例,0.012,0.01152,True,,filled_1_1
+2–5 個中間人,0.037,0.03714,True,,filled_2_5
+6–20 個中間人,0.096,0.09578,True,,filled_6_20
+21–100 個中間人,0.394,0.39434,True,,filled_21_100
+超過 100 個中間人,0.897,0.89699,True,,filled_101_999
+全部的洞,0.247,0.24684,True,,filled_all
+原研究完成的計算次數（存檔統計）,2907.0,2907.0,True,,runs
+方法兩兩比較組數（存檔統計）,7507.0,7507.0,True,,comparisons
+其中有效的組數（存檔統計）,7447.0,7447.0,True,,valid_comparisons
+兩兩先後相反的比例，中位數（存檔統計）,0.236,0.23562,True,,median_reversal
+技術細分類（存檔統計）,0.144,0.14353,True,,median_reversal_CPC_group_projection
+技術大類（存檔統計）,0.203,0.20332,True,,median_reversal_CPC_subclass_projection
+公司合作（存檔統計）,0.353,0.3527,True,,median_reversal_assignee_projection
+專利引用（存檔統計）,0.448,0.44775,True,,median_reversal_citation_directed
+公司合作：Constraint 與連線數的名次相像度（2017–2025 年中位數）,0.76,0.7613,True,,firms_median_rho_constraint_degree

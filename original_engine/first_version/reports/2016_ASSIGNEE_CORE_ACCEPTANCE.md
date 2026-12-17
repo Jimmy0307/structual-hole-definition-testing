@@ -1,0 +1,9 @@
+# 2016 assignee core: scoped acceptance for temporal extension
+
+Date: 2026-12-03 Asia/Taipei. This gate accepts the **binary undirected observed-assignee core pipeline**, subject to input-partition parity. It does not accept the entire 2016 benchmark or the twelve families in every graph layer.
+
+Accepted core: observed entity universe including isolates; incidence deduplication; binary joint-assignee projection; degree/P/closure; Burt effective size/efficiency/constraint; restricted O=1 seven-term decomposition; P/Q/PQ/exclusive indicator; component labels and validity flags. These have full2016node outputs, independent library/analytic checks, exhaustive5/6-node enumeration and an adversarial review. ISH/RSH/native/weighted extensions have their own restricted receipts and are not automatically promoted to every temporal window.
+
+Before temporal execution, verify year2016 prepared incidence against the preserved2016 incidence and primary filtering (utility,withdrawn=0,grantyear). Abort on mismatch and preserve diagnostics. Same source entity IDs are retained across windows; current disambiguation is retrospective and its historical release is unknown. Counts are descriptive snapshot reconstructions, not as-of-year data releases.
+
+Proceed with yearly2016–2025, pooled2016–2025, three-year and five-year windows **for accepted core measures only**. Write per-window checkpoints and resource costs. Global BC on pooled windows is a distinct computation and may remain explicitly pending; no sampled substitute is silently used. Native incidence is retained. Report temporal comparisons on intersection and union populations, treating absent nodes separately from observed isolates and Q/P=0 undefinedness. Save all failed attempts. This limited extension satisfies the related-formula/pipeline gate; missing inventor and other method families remain visible and do not become a full2016PASS.

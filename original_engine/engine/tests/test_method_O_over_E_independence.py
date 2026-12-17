@@ -1,0 +1,32 @@
+"""Tests for plugin O_over_E_independence: hand-computed toys (triangle, star+isolate, path, K4), >=50 random incidences vs the
+independent incidence-recount oracle, domain blocking without frozen counts, determinism."""
+import math
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from _cooc_cases import run_common_suite, run_negative_and_determinism, run_random_oracle  # noqa: E402
+
+MID = "O_over_E_independence"
+K6 = [("A", "B"), ("A", "C"), ("A", "D"), ("B", "C"), ("B", "D"), ("C", "D")]
+# Hand-computed: TRIANGLE s=(A3,B2,C1), c_AB=2,c_AC=1,c_BC=1, N=10; STAR s_X=3, leaves 1, N=5;
+# PATH s=(A1,B2,C1), c=1, N=4; K4 one patent of 4, s=1, c=1, N=2.
+EXPECTED = {
+    "triangle": {("A", "B"): 10 / 3, ("A", "C"): 10 / 3, ("B", "C"): 5.0},
+    "star": {("L1", "X"): 5 / 3, ("L2", "X"): 5 / 3, ("L3", "X"): 5 / 3},
+    "path": {("A", "B"): 2.0, ("B", "C"): 2.0},
+    "k4": {k: 2.0 for k in K6},
+}
+
+
+def test_hand_computed_toys():
+    run_common_suite(MID, EXPECTED)
+
+
+def test_random_graphs_match_oracle():
+    run_random_oracle(MID, 60)
+
+
+def test_blocking_negative_cases_and_determinism():
+    run_negative_and_determinism(MID)
